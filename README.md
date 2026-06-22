@@ -217,9 +217,7 @@ Guía oficial de Vite:
 https://vite.dev/guide/
 ```
 
-## Video explicativo
-
-Pendiente agregar link de Loom o YouTube.
+## Video explicativogit push
 
 ```text
 https://youtu.be/US027XR4RAE
